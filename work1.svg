@@ -7,5 +7,9 @@
  @keyframes blink{50%{opacity:.32}}
  .pulse{animation:blink 1.65s infinite}
  .scanner{animation:pass 4.8s linear infinite}
- @media(prefers-reduced-motion:reduce){*{animation:none!important}.scanner{display:none}}
+ @media(prefers-reduced-motion:reduce){
+   @keyframes glow{0%,100%{opacity:.42}40%,70%{opacity:1}}
+   .bar,.line,.pulse,text[style*="jump"]{animation-name:glow!important;animation-duration:5s!important}
+   .scanner{display:none}
+ }
  </style><rect x="0" y="0" width="470" height="150" fill="#0d1117"/><rect x="4" y="4" width="462" height="142" fill="#151a21"/><rect class="pulse" x="20" y="25" width="10" height="10" fill="#ff3838"/><text font-family="monospace" x="43" y="38" text-anchor="start" font-size="20" fill="#ff3838">TourMate</text><text style="animation:jump 2.4s ease-in-out 0.35s infinite" font-family="monospace" x="435" y="38" text-anchor="start" font-size="20" fill="#ff3838">↗</text><text font-family="monospace" x="20" y="80" text-anchor="start" font-size="17" fill="#f4f5f7">Find a trip and join a group</text><text font-family="monospace" x="20" y="123" text-anchor="start" font-size="15" fill="#abb3be">Workers / D1</text><g style="animation:pass 5.5s linear -0.35s infinite" class="scanner"><rect y="144" width="100" height="2" fill="#ff3838"/></g></svg>
