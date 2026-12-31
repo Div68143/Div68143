@@ -1,16 +1,16 @@
-## Hi there 👋
+[![Divyansh Kumar · Incoming Data Analyst at Deloitte USI · KIIT University, B.Tech CSE 2027 · Python, SQL and machine learning](./intro.svg)](https://div68143.github.io/)
 
-<!--
-**Div68143/Div68143** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+![2026 GitHub activity snapshot · 163 contributions · 29 active days · 11-day streak · Select a project to open its demo](./activity.svg)
 
-Here are some ideas to get you started:
+<a href="https://div68143.github.io/VAANI/"><img width="49%" src="./work0.svg" alt="Try VAANI"></a>
+<a href="https://div68143.github.io/TourMate/"><img width="49%" src="./work1.svg" alt="Try TourMate"></a>
+<a href="https://div68143.github.io/Gesture-Control/"><img width="49%" src="./work2.svg" alt="Try Gesture Control"></a>
+<a href="https://div68143.github.io/AI-Autocorrect/"><img width="49%" src="./work3.svg" alt="Try AI Autocorrect"></a>
+<a href="https://div68143.github.io/Campus-Voice-Assistant/"><img width="49%" src="./work4.svg" alt="Try Campus Voice Assistant"></a>
+<a href="https://div68143.github.io/"><img width="49%" src="./work5.svg" alt="Explore my portfolio"></a>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+<a href="https://div68143.github.io/"><b>Portfolio ↗</b></a>　 · 　
+<a href="https://www.linkedin.com/in/divyansh-kumar-4b885a207/"><b>LinkedIn ↗</b></a>　 · 　
+<a href="https://github.com/Div68143?tab=repositories"><b>Source code ↗</b></a>
+</p>
