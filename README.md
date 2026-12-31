@@ -1,6 +1,6 @@
 [![Divyansh Kumar · Incoming Data Analyst at Deloitte USI · KIIT University, B.Tech CSE 2027 · Python, SQL and machine learning](./intro.svg)](https://div68143.github.io/)
 
-![2026 GitHub activity snapshot · 163 contributions · 29 active days · 11-day streak · Select a project to open its demo](./activity.svg)
+![Monthly contributions, language breakdown for five projects and 2026 GitHub activity snapshot · 163 contributions · 29 active days · 11-day streak · Select a project to open its demo](./activity.svg)
 
 <a href="https://div68143.github.io/VAANI/"><img width="49%" src="./work0.svg" alt="Try VAANI"></a>
 <a href="https://div68143.github.io/TourMate/"><img width="49%" src="./work1.svg" alt="Try TourMate"></a>
